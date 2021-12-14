@@ -42,7 +42,23 @@ https://www.markdownguide.org/basic-syntax/
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1646587771520185046/33F7BE5919B5675DF2791F0F8A34305F68F414F7/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Betabound!** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2010607826) | [✅](https://community.playstarbound.com/resources/betabound.5946/) | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1634233991866050935/564E89391F3571CFD8A2DC41E62F9293EDA317EE/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Maple32** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2568667104) | [✅](https://community.playstarbound.com/resources/maple-32.6139/) | |
 
+
 # Races
+
+| | | <img src="https://github.githubassets.com/favicons/favicon.svg" width=30 height=30 /> | <img src="https://steamcommunity.com/favicon.ico" width=30 height=30 /> | <img src="https://chucklefish.org/wp-content/themes/chucklefish/img/logo-chucklefish-fish.png" width=30 height=30 /> | Comment |
+|---|---|:-:|:-:|:-:|---|
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/260470690639835806/4B15ACDF9FBC94261FE0B3CB04591E3940D4F243/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Avali Triage** | [✅](https://github.com/Avali-Triage-Team/Avali) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=729558042&searchtext=avali+triage) | [✅](https://community.playstarbound.com/resources/avali-triage.2852/) | |
+|➕| Extra Avali Objects | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1949190820) | ❌ | |
+|➕| Extra Avali Mannequins | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1938476850) | ❌ | |
+|➕| Extra Avali Doors | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1941344105) | ❌ | |
+|➕| Avali Additions | ❌ | [✅](https://steamcommunity.com/workshop/filedetails/?id=751976722) | ❌ | |
+|➕| Avali Plated Energy Rail Hatch | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=946935581) | ❌ | |
+|➕| Avali Plus | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1636662922) | ❌ | Breaks FU??? |
+|➕| Akea [An Avalon Decorations Mod] | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1431949168) | ❌ | |
+|➕| Avali Additions | ❌ | [✅](https://steamcommunity.com/workshop/filedetails/?id=751976722) | ❌ | |
+|➕| Avali Additions | ❌ | [✅](https://steamcommunity.com/workshop/filedetails/?id=751976722) | ❌ | |
+
+
 
 # UI
 
