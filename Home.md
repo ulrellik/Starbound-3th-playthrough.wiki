@@ -33,8 +33,14 @@ https://www.markdownguide.org/basic-syntax/
 |🩹| CN More Farming | [✅](https://github.com/ColonolNutty/MoreFarmingFU) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=928896807) | [✅](https://community.playstarbound.com/resources/cn-more-farming-revitalization-frackin-universe-addon.4710/) | |
 |🩹| CN More Farming FR | [✅](https://github.com/ColonolNutty/MoreFarmingFrackinRaces) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1652841243) | [✅](https://community.playstarbound.com/resources/cn-more-farming-frackin-races-patch.5670/) | |
 |🩹| Maple32 | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2659025399) | ❌ | |
-
-
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1709663824649989052/AF4589B38DEED4DF9862027BA09D969A43DD472A/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Arcana** | [✅](https://github.com/sleepySva/sva_arcana) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2359135864) | [✅](https://community.playstarbound.com/resources/arcana.6093/) | |
+|🩹| The Saturnians | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2375350009) | ❌ | |
+|🩹| K'Rakoths | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2607069863) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/948464658786151357/41CDE636543146E837ED82EB88F53BE3E1E21CF2/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Elithian Races** | [✅](https://github.com/Aegonian/ElithianAllianceStarboundMod) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=850109963) | [✅](https://community.playstarbound.com/resources/elithian-races-mod-a-starbound-expansion.3019/) | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1590289107298425777/457378D74F0B4A0FDAFB35CA93D7030A7D363140/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Shellguard** | [✅](https://github.com/TravellingMerchant/shellguard) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1563376005) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1848161050698698846/B1D3A4CDAEA4CD57424112B72E1F441C99534F66/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Starforge** | [✅](https://github.com/Frykas/TheStarForge) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2431875552) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1646587771520185046/33F7BE5919B5675DF2791F0F8A34305F68F414F7/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Betabound!** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2010607826) | [✅](https://community.playstarbound.com/resources/betabound.5946/) | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1634233991866050935/564E89391F3571CFD8A2DC41E62F9293EDA317EE/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Maple32** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2568667104) | [✅](https://community.playstarbound.com/resources/maple-32.6139/) | |
 
 # Races
 
