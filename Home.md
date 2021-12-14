@@ -53,7 +53,7 @@ https://www.markdownguide.org/basic-syntax/
 |➕| Extra Avali Doors | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1941344105) | ❌ | |
 |➕| Avali Additions | ❌ | [✅](https://steamcommunity.com/workshop/filedetails/?id=751976722) | ❌ | |
 |➕| Avali Plated Energy Rail Hatch | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=946935581) | ❌ | |
-|➕| Avali Plus | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1636662922) | ❌ | They say it breaks FU, but seems outdated?!? |
+|➕| Avali Plus | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1636662922) | ❌ | INCOMP FU |
 |➕| Akea [An Avalon Decorations Mod] | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1431949168) | ❌ | |
 |➕| Avali Alternate Ship | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=729675474) | [✅](https://community.playstarbound.com/resources/avali-triage-alternate-ship.4073/) | |
 |➕| Avali Augments And Assorments: Revisited | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=936735031) | ❌ | |
