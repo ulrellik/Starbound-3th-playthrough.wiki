@@ -22,11 +22,18 @@ https://www.markdownguide.org/basic-syntax/
 |🩹| S.A.I.L. Modded Race Support | [✅](https://github.com/xn-5o8h/FUSAILModdedRaceSupport) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1411331676) | [✅](https://community.playstarbound.com/resources/fu-s-a-i-l-modded-race-support.5374/) | |
 |🩹| BYOS Modded Race Support | [✅](https://github.com/Hubnester/FUBYOSModdedRaceSupport) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1194878261) | [✅](https://community.playstarbound.com/resources/official-fu-byos-modded-race-patch.5094/) | |
 |🩹| Avali Triage | [✅](https://github.com/Kherae/FU-Avali-Triage-Patch) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2052758462) | ❌ | |
-|🩹➕| MOD+ | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
-|🩹➕| MOD+ | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
-|🩹➕| MOD+ | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
-|🩹➕| MOD+ | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
-|🩹➕| MOD+ | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
+|🩹| Extremely common Avali | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2221174813) | ❌ | |
+|🩹| Elithian Races | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2109242974) | ❌ | |
+|🩹| Elithian Races BYOS | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2375270402) | ❌ | |
+|🩹| Shellguard | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1686763043) | [✅](https://community.playstarbound.com/resources/shellguard-mech-patch-fu.5770/) | |
+|🩹| The Saturnians | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1987370505) | ❌ | |
+|🩹| Galactic Dungeons | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2009993372) | ❌ | |
+|🩹| Project Redemption | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2185949973) | ❌ | |
+|🩹| K'Rakoths | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2605267672) | ❌ | |
+|🩹| CN More Farming | [✅](https://github.com/ColonolNutty/MoreFarmingFU) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=928896807) | [✅](https://community.playstarbound.com/resources/cn-more-farming-revitalization-frackin-universe-addon.4710/) | |
+|🩹| CN More Farming FR | [✅](https://github.com/ColonolNutty/MoreFarmingFrackinRaces) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1652841243) | [✅](https://community.playstarbound.com/resources/cn-more-farming-frackin-races-patch.5670/) | |
+|🩹| Maple32 | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2659025399) | ❌ | |
+
 
 
 # Races
