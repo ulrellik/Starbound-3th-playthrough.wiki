@@ -132,11 +132,43 @@ https://www.markdownguide.org/basic-syntax/
 
 # Exploration
 
+| | | <img src="https://github.githubassets.com/favicons/favicon.svg" width=30 height=30 /> | <img src="https://steamcommunity.com/favicon.ico" width=30 height=30 /> | <img src="https://chucklefish.org/wp-content/themes/chucklefish/img/logo-chucklefish-fish.png" width=30 height=30 /> | Comment |
+|---|---|:-:|:-:|:-:|---|
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/835832255998351516/75DEA92EB4E3709D2CB19C0A6880DFBA14670BFD/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Fabmats Dungeonpack** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1003150575) | ❌ | |
+| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
+| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
+| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
+| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
+| <img src="" width=30 height=30 /> | **Tidalbelt planets** | ❌ | ❌ | ❌ | |
+|➕| MOD | ❌ | [✅]() | ❌ | |
+|➕| MOD | ❌ | [✅]() | ❌ | |
+|➕| MOD | ❌ | [✅]() | ❌ | |
+|➕| MOD | ❌ | [✅]() | ❌ | |
+|➕| MOD | ❌ | [✅]() | ❌ | |
+|➕| MOD | ❌ | [✅]() | ❌ | |
+|➕| MOD | ❌ | [✅]() | ❌ | |
+
+
 # Quest
+
+| | | <img src="https://github.githubassets.com/favicons/favicon.svg" width=30 height=30 /> | <img src="https://steamcommunity.com/favicon.ico" width=30 height=30 /> | <img src="https://chucklefish.org/wp-content/themes/chucklefish/img/logo-chucklefish-fish.png" width=30 height=30 /> | Comment |
+|---|---|:-:|:-:|:-:|---|
+| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
+|🩹➕| MOD+ | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
 
 # Lore
 
+| | | <img src="https://github.githubassets.com/favicons/favicon.svg" width=30 height=30 /> | <img src="https://steamcommunity.com/favicon.ico" width=30 height=30 /> | <img src="https://chucklefish.org/wp-content/themes/chucklefish/img/logo-chucklefish-fish.png" width=30 height=30 /> | Comment |
+|---|---|:-:|:-:|:-:|---|
+| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
+|🩹➕| MOD+ | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
+
 # Construction
+
+| | | <img src="https://github.githubassets.com/favicons/favicon.svg" width=30 height=30 /> | <img src="https://steamcommunity.com/favicon.ico" width=30 height=30 /> | <img src="https://chucklefish.org/wp-content/themes/chucklefish/img/logo-chucklefish-fish.png" width=30 height=30 /> | Comment |
+|---|---|:-:|:-:|:-:|---|
+| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
+|🩹➕| MOD+ | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
 
 # Tweaks
 
