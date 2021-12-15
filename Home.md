@@ -42,6 +42,7 @@ https://www.markdownguide.org/basic-syntax/
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1646587771520185046/33F7BE5919B5675DF2791F0F8A34305F68F414F7/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Betabound!** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2010607826) | [✅](https://community.playstarbound.com/resources/betabound.5946/) | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1634233991866050935/564E89391F3571CFD8A2DC41E62F9293EDA317EE/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Maple32** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2568667104) | [✅](https://community.playstarbound.com/resources/maple-32.6139/) | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1656726094525714885/F99B2E57517BC9060D72CF8920B265C265304A22/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Project Redemption** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1397217904) | [✅](https://community.playstarbound.com/resources/project-redemption.5377/) | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1482199122950571854/54245589C64DEB951D6149924FEDC25AB69C456F/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **The Ironsides** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2177711780) | [✅](https://community.playstarbound.com/resources/the-ironsides.6024/) | |
 
 # Races
 
@@ -190,15 +191,28 @@ https://www.markdownguide.org/basic-syntax/
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/941714614644213847/47F1F1B383AC32C24A14C12512B3C1A23202852D/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Skittles Outfit Modpack** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1146396826) | ❌ | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/449617965194715135/B99F26295F48845FB96E397BA5A2D090D4F29AD8/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Explorerpod** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=738601381) | ❌ | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/788608432742138304/5F02E57513AFE30280794699E0297A05CAD4B126/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Core Tech** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1772732697) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1774958062173265964/E0219341AA1C7BA647D681836B9F9528ADC99964/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Green's Dye Suite** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1666272764) | [✅](https://community.playstarbound.com/resources/greens-dye-suite.6016/) | |
 
 
 # Construction
 
 | | | <img src="https://github.githubassets.com/favicons/favicon.svg" width=30 height=30 /> | <img src="https://steamcommunity.com/favicon.ico" width=30 height=30 /> | <img src="https://chucklefish.org/wp-content/themes/chucklefish/img/logo-chucklefish-fish.png" width=30 height=30 /> | Comment |
 |---|---|:-:|:-:|:-:|---|
-| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
-|🩹➕| MOD+ | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/273975558788306199/241C7DD9D143F69F80AD0E2C7F6302B12BB10E33/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | ** Macrochip** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=729444820) | [✅](https://community.playstarbound.com/resources/macrochip-and-logic-upgrades.3420/) | |
+|🩹| Macrochip Patch | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1923815089) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/789755520846275819/E9EBDEB565F65E1AAD5753F1D0945AE55C7DC913/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **WW Furnishing** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1417364378) | [✅](https://community.playstarbound.com/resources/ww-furnishing.5389/) | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1633076066613338987/25099E181D8088C9ADA69E2FCF378F69DFE9D9F4/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **WW's VA-11 HALL-A** | ❌ | ❌[✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1379859166) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1304304432372291669/502678E98C821860C3FDD4CE04796DAA8A7EF22F/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Letheia Expanded** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1987992979) | [✅](https://community.playstarbound.com/resources/letheia-expanded.5971/) | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/916920064211040720/87F9B0F6C32E72BC93917964043290AE3DB202EF/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Placeable Dynamic FTL Drive** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1340754681) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/252589391305386860/107B9BC5C482715614768CCEA035A4F8D4A65B64/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Extra Plushies** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=770842120) | [✅](https://community.playstarbound.com/resources/extra-plushies.4208/) | |
+|🩹| Extra Plushies Fix Patch | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1232184442) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/903401556512233532/A1057572404C5304EDE7CA8C4F3CFF22193499CA/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Glowing Colored Neon Blocks** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1247702517) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/856107890641008431/D2D2EC183A3CCE6CBD031A8CDF8DAF67E0723BA8/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Tenant Pack** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=838356389) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1725423461659579755/E2ADC028AB15854C355DD3BF7AF71E76CBAA0DC9/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Janothia's Avali Door Pack** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1411633978) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/951842358507098906/88B733DC4296E5113441B2D5D7A51121F913FFA1/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Erchius Crystal Module** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1546909574) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/189542958398884792/7CDFC3B459D517B010B58C49AD97207D7AE33613/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Nostalgic Greenery** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=792823395) | ❌ | |
 
 # Tweaks
-
+https://steamcommunity.com/sharedfiles/filedetails/?id=2579660173
+https://steamcommunity.com/sharedfiles/filedetails/?id=1543219534
 
