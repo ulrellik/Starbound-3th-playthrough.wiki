@@ -113,7 +113,22 @@ https://www.markdownguide.org/basic-syntax/
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/829073734724384625/906FEAE55F3FB2F9A2C6826748D97C2AC2E6715C/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Extra Zoom Levels** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=729791646) | ❌ | |
 
 
-# Farming
+# Farming/Cooking
+
+| | | <img src="https://github.githubassets.com/favicons/favicon.svg" width=30 height=30 /> | <img src="https://steamcommunity.com/favicon.ico" width=30 height=30 /> | <img src="https://chucklefish.org/wp-content/themes/chucklefish/img/logo-chucklefish-fish.png" width=30 height=30 /> | Comment |
+|---|---|:-:|:-:|:-:|---|
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/787413410856895783/6E40ABEF3B541FF9EF1346B0D037FD3AFDA9C4AF/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **CN More Farming: Revitalization** | [✅](https://github.com/ColonolNutty/MoreFarming) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=927259833) | [✅](https://community.playstarbound.com/resources/cn-more-farming.4537/) | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/770610980659236734/E0FA5C293787BE2281DB89A7E4669D23F9169B80/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Shattered Alchemy!** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1945946369) | [✅](https://community.playstarbound.com/resources/shattered-alchemy.5689/) | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/273975558788210998/A64645A2556BCF39E1294C6B0FE4F171F652400F/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Gardenbot2 : Reboot Edition** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=729428280) | [✅](https://community.playstarbound.com/resources/gardenbot-2-1-rebooted.3036/) | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/936055997122259062/4AE233FC190DAC5EC8C56CC1E1190E62ABF657C3/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Aging Alien Alcohols** | ❌ | [✅](https://steamcommunity.com/workshop/filedetails/?id=1199608652) | [✅](https://community.playstarbound.com/resources/aging-alien-alcohols.5087/) | |
+|➕| Aging Alien Alcohol Addon | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1636723841) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1693903078379188066/4E09EDBE233D5AA8FE9EA0EC1256E95CA3D446FF/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Growing Trays!** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2574257768) | ❌ | |
+|➕| GT!+M32 Chemical Fertilizer | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2620069025) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/775100200405124232/F3F39B5BBB1D6D245BE606499F6DEA126D663E1C/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **New Farmables: Fish** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1810545647) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/252587488378476290/E1DB21EF2F9EEBE2C4F391675589C411D633D242/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **The Protectorate Flower: Farmable and Potted** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=756687845) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/770610980653344128/41DD3D451EFF9DB1A3818E62EA2421FD246403EA/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Nutrient Bar Maker!** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1944651584) | ❌ | |
+
+
 
 # Exploration
 
