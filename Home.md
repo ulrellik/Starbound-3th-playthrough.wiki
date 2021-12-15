@@ -139,14 +139,16 @@ https://www.markdownguide.org/basic-syntax/
 | <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
 | <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
 | <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
-| <img src="" width=30 height=30 /> | **Tidalbelt planets** | ❌ | ❌ | ❌ | |
-|➕| MOD | ❌ | [✅]() | ❌ | |
-|➕| MOD | ❌ | [✅]() | ❌ | |
-|➕| MOD | ❌ | [✅]() | ❌ | |
-|➕| MOD | ❌ | [✅]() | ❌ | |
-|➕| MOD | ❌ | [✅]() | ❌ | |
-|➕| MOD | ❌ | [✅]() | ❌ | |
-|➕| MOD | ❌ | [✅]() | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1702911676508770428/3750E9D2AF6E5A0F25CCE89E05940CDCF540E648/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Tidalbelt planets** | ❌ | ❌ | ❌ | |
+|➕| Thermal Surge Planets | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2552968317) | ❌ | |
+|➕| Arctic Everwood Planets | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2491627322) | ❌ | |
+|➕| Cosetropilis Planets | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2582274902) | ❌ | |
+|➕| Overgrown Planets | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2587899098) | ❌ | |
+|➕| Nightshade Planets | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2438077302) | ❌ | |
+|➕| Anomalous Empyerian Planet | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2393201436) | ❌ | |
+|➕| Hypothermic Planets | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2329389933) | ❌ | |
+|➕| Solar Seared | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2228442297) | ❌ | |
+|➕| Oriata Desert planets | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2211506494) | ❌ | |
 
 
 # Quest
