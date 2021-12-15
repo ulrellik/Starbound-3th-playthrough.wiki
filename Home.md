@@ -149,16 +149,31 @@ https://www.markdownguide.org/basic-syntax/
 |➕| Hypothermic Planets | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2329389933) | ❌ | |
 |➕| Solar Seared | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2228442297) | ❌ | |
 |➕| Oriata Desert planets | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2211506494) | ❌ | |
+| <img src="https://steamcommunity.com/sharedfiles/filedetails/?id=1660547150" width=30 height=30 /> | **The Essential Galactic Cruise** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1660547150) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1182705808148106757/362F7F82D29BD284B42040356F65F95F5BD54BED/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Enternia** | [✅](https://github.com/Ceterai/Enternia) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2006558650) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1820014648643666063/F656DD9781DCFEEA20024DA47C2AFB38E55A5C2C/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Project Ancient Cosmos** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2644341899) | ❌ | INCOMP FU |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1618471679331567344/F31C1375BAA7B93816C02863FA27985EE623DF9F/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Vanilla World Variety** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2613254568) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1464184469239082885/76EE53CDD5CCBA3DFE4B632C0AF0A4071D1E0A5C/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Adventurer’s Addons: Loot, Treasure, and Equipment Expanded!** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2173629563) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1617345978457515522/13D6F1B5F968DCC35D5CB519E05610013FD5C766/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **K'Rakoths, the Lords of the Cosmos** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2604255131) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/790883302970115396/8D5684B3CCED3961EE957DA96722C9C7BA60D128/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Galactic Dungeons** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2009744270) | ❌ | |
 
 
-# Quest
+# Quest/Lore
 
 | | | <img src="https://github.githubassets.com/favicons/favicon.svg" width=30 height=30 /> | <img src="https://steamcommunity.com/favicon.ico" width=30 height=30 /> | <img src="https://chucklefish.org/wp-content/themes/chucklefish/img/logo-chucklefish-fish.png" width=30 height=30 /> | Comment |
 |---|---|:-:|:-:|:-:|---|
-| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
-|🩹➕| MOD+ | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/851597681631628861/B3AD24D25D1C7FF0B5B043005D14DE460C537678/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **The Bookstore** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1108897518) | [✅](https://github.com/GonDragon/Bookstore-Starbound) | |
+|➕| Codex - A bookstore addon | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1109790315) | ❌ | |
+|➕| gensou's legacy lore | ❌ | [✅](https://steamcommunity.com/workshop/filedetails/?id=1331469246) | ❌ | |
+|➕| gensou's legacy lore - The Bookstore addon FULL | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1331485599) | ❌ | |
+|➕| Project Redemption-Bookstore Compat | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2151304194) | ❌ | |
+|➕| Novakid Codices | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1824175379) | ❌ | |
+|➕| Cut Content - Hiraki Corale Codices | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1816413438) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/948454236040871080/C6CCC5F4BF69E5CD009F5DA9E54E08638B7FC1F1/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Extended Story** | [✅](https://github.com/LunarEyeGaming/ExtendedStory) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=899795176) | [✅](https://community.playstarbound.com/resources/extended-story.5146/) | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1007060286058541666/E80960D62FFD868FC560619074A5BD351D0950AC/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Return to Earth Overhauled** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1845945195) | [✅](https://community.playstarbound.com/resources/return-to-earth-overhauled.5846/) | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1859420404145817649/F60F407C1492B30D8693DA6E1B860F2625AE58E0/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Novakid Artifact Quest Mod** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2661670128) | ❌ | |
 
-# Lore
+# Equipment
 
 | | | <img src="https://github.githubassets.com/favicons/favicon.svg" width=30 height=30 /> | <img src="https://steamcommunity.com/favicon.ico" width=30 height=30 /> | <img src="https://chucklefish.org/wp-content/themes/chucklefish/img/logo-chucklefish-fish.png" width=30 height=30 /> | Comment |
 |---|---|:-:|:-:|:-:|---|
