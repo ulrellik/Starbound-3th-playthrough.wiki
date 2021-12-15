@@ -99,10 +99,10 @@ https://www.markdownguide.org/basic-syntax/
 |🩹| Frackin Universe: More Planet Info Official Patch | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2141522956) | ❌ | |
 |🩹| 1.4 Quest Marker Fix | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1772643711) | ❌ | |
 |🩹| More Planet Info - FU Patch | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1639501560) | ❌ | |
-|🩹| More Planet Info- Letheia Expanded Addon | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2071883876) | ❌ | |
-|🩹| More Planet Info- Saturnians Addon | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1733755757) | ❌ | |
-|🩹| Galactic Dungeons + More Planet Info | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2010914574) | ❌ | |
-|🩹| More Planet Info: Maple32 patch | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2678547138) | ❌ | |
+|🩹| Letheia Expanded | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2071883876) | ❌ | |
+|🩹| Saturnians | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1733755757) | ❌ | |
+|🩹| Galactic Dungeons | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2010914574) | ❌ | |
+|🩹| Maple32 | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2678547138) | ❌ | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1809859442368014734/463A6541DBB64B296D2BF1C6B7C754EC4D93ACF2/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Ruler** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2451043851) | ❌ | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1460806695732963457/E93FC790FE34D789B43145D53B8C399804F05D3E/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Longer Ship Travel Time** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2172966058) | [✅](https://community.playstarbound.com/resources/longer-ship-travel-time.6018/) | In-System travel works lala with FU, but still acceptable |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/169287576661480660/8A728BE64FB17AC1F0D205675DC8919F1884AFFB/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Action Spawn Rates [1/50]** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=875783501) | [✅](https://community.playstarbound.com/resources/increased-action-spawn-rates.4081/) | |
