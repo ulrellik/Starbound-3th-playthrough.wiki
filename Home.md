@@ -135,10 +135,10 @@ https://www.markdownguide.org/basic-syntax/
 | | | <img src="https://github.githubassets.com/favicons/favicon.svg" width=30 height=30 /> | <img src="https://steamcommunity.com/favicon.ico" width=30 height=30 /> | <img src="https://chucklefish.org/wp-content/themes/chucklefish/img/logo-chucklefish-fish.png" width=30 height=30 /> | Comment |
 |---|---|:-:|:-:|:-:|---|
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/835832255998351516/75DEA92EB4E3709D2CB19C0A6880DFBA14670BFD/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Fabmats Dungeonpack** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1003150575) | ❌ | |
-| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
-| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
-| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
-| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1749066801656007756/F591EAEE7E3C1BE581AAC8E646FA38EF9514F9AC/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **More NPC Ships** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1390490083) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1763691353671686277/E155AE67F4F336EBAE69221C986D74343F1B512E/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Less Dead Moons - Moon Dungeons** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2380700372) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1037464024154287918/E6473EA8D366D707F224D10B19128125C26E3E08/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **The Aether Mod** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1941217152) | ❌ | WIP |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/763851954378178475/4B3C9E9E76BE34B8CFF4AD79C3A0F00DC1743CC2/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Balanced Asteroids 2** | [✅](https://github.com/northwesttrees-gaming/Balanced-Asteroids-2) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1910612608) | ❌ | WIP |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1702911676508770428/3750E9D2AF6E5A0F25CCE89E05940CDCF540E648/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Tidalbelt planets** | ❌ | ❌ | ❌ | |
 |➕| Thermal Surge Planets | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2552968317) | ❌ | |
 |➕| Arctic Everwood Planets | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2491627322) | ❌ | |
