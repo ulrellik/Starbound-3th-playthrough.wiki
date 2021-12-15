@@ -65,7 +65,7 @@ https://www.markdownguide.org/basic-syntax/
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/959730821852243316/6599F8DEA9CC364EFD6869C7060485B57AFCA70D/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **The Orcana** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=729432341) | [✅](https://community.playstarbound.com/resources/the-orcana.2747/) | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/218815564729000433/BE50CF23A265E34BC8A0DF8BC3A57C312B74BE53/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Felin** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=729429063) | [✅](https://community.playstarbound.com/resources/felins.68/) | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1816634508445521606/3DB20EF71082C798E627E92B7CC222A6E752A457/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Scyphojel, Space Jellyfish!** | [✅](https://github.com/CyanSkyKnight/Scyphojel) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2655101811) | ❌ | |
-
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1651094693528143453/8CFD2A03067D390EBA85B10B428017BEE1F84EC8/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Futara's Dragon Race** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1958993491) | [✅](https://community.playstarbound.com/resources/futaras-dragon-race-revived-out-date-mod-from-2014.1278/) | |
 
 
 # UI
