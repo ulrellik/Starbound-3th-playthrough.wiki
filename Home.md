@@ -92,6 +92,27 @@ https://www.markdownguide.org/basic-syntax/
 
 # Quality of Life
 
+| | | <img src="https://github.githubassets.com/favicons/favicon.svg" width=30 height=30 /> | <img src="https://steamcommunity.com/favicon.ico" width=30 height=30 /> | <img src="https://chucklefish.org/wp-content/themes/chucklefish/img/logo-chucklefish-fish.png" width=30 height=30 /> | Comment |
+|---|---|:-:|:-:|:-:|---|
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1759188247844907066/5E39527D4F5A703B1C1A3D3C4F23912ACE01BA04/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Enhanced Storage** | [✅](https://github.com/NeoVanAlemania/EnhancedStorage) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=731220462) | [✅](https://community.playstarbound.com/resources/enhanced-storage.2450/) | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/877501800079814455/20BDD48072CB6CA222999411C73D7224092013A9/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **More Planet Info** | ❌ | [✅](https://steamcommunity.com/workshop/filedetails/?id=1117007107) | ❌ | |
+|🩹| Frackin Universe: More Planet Info Official Patch | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2141522956) | ❌ | |
+|🩹| 1.4 Quest Marker Fix | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1772643711) | ❌ | |
+|🩹| More Planet Info - FU Patch | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1639501560) | ❌ | |
+|🩹| More Planet Info- Letheia Expanded Addon | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2071883876) | ❌ | |
+|🩹| More Planet Info- Saturnians Addon | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1733755757) | ❌ | |
+|🩹| Galactic Dungeons + More Planet Info | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2010914574) | ❌ | |
+|🩹| More Planet Info: Maple32 patch | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2678547138) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1809859442368014734/463A6541DBB64B296D2BF1C6B7C754EC4D93ACF2/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Ruler** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2451043851) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1460806695732963457/E93FC790FE34D789B43145D53B8C399804F05D3E/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Longer Ship Travel Time** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2172966058) | [✅](https://community.playstarbound.com/resources/longer-ship-travel-time.6018/) | In-System travel works lala with FU, but still acceptable |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/169287576661480660/8A728BE64FB17AC1F0D205675DC8919F1884AFFB/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Action Spawn Rates [1/50]** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=875783501) | [✅](https://community.playstarbound.com/resources/increased-action-spawn-rates.4081/) | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1651095198634812682/159F3CE7D0824489E68ECA37AA8A71B3305B99E9/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Futara's Dragon Engine** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2297133082) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1663478958352054102/3CDF336E17E2B7A6833904EAC3AD7485E7C3FA82/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Show Item Names!** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2283501469) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1749054854241028190/7BB55F4EA8A24006E31F6504178ABA17817258E8/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Rare Monster Loot: Fixes and Improvements** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2382540826) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1629730806261122747/8AA7400A1FD0C07B1C0643013698ACD13BE7AD86/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Planet Navigation Tools** | [✅](https://github.com/DreadLord369/PlanetNavigationTools) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2613620322) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/829073734724384625/906FEAE55F3FB2F9A2C6826748D97C2AC2E6715C/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Extra Zoom Levels** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=729791646) | ❌ | |
+
+
 # Farming
 
 # Exploration
