@@ -174,6 +174,8 @@ https://www.markdownguide.org/basic-syntax/
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/948454236040871080/C6CCC5F4BF69E5CD009F5DA9E54E08638B7FC1F1/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Extended Story** | [✅](https://github.com/LunarEyeGaming/ExtendedStory) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=899795176) | [✅](https://community.playstarbound.com/resources/extended-story.5146/) | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1007060286058541666/E80960D62FFD868FC560619074A5BD351D0950AC/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Return to Earth Overhauled** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1845945195) | [✅](https://community.playstarbound.com/resources/return-to-earth-overhauled.5846/) | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1859420404145817649/F60F407C1492B30D8693DA6E1B860F2625AE58E0/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Novakid Artifact Quest Mod** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2661670128) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/447365001610868938/D2105623927C64C08BDA65DE729CEA868F2F9B60/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Mecharachnid** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=734103731) | ❌ | |
+
 
 # Equipment
 
@@ -182,12 +184,14 @@ https://www.markdownguide.org/basic-syntax/
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1628572732574166918/5A2CB522E681F29A04AE6561D7AE2DC5284F8EE9/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **The Black Armory** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1661195686) | ❌ | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1769331907133339598/288BED3277BAFC13205BE96813A19EBCD183AB00/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Project Knightfall** | [✅](https://github.com/Nitrosteel/Project-Knightfall) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2010883172) | [✅](https://community.playstarbound.com/resources/project-knightfall.5969/) | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1792974823160700787/D7EAFB46731880CCFE7969BD9F33961F71CEE83E/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **StarTech - Stardust Technologies** | [✅](https://github.com/zetaPRIME/sb.StardustSuite) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=764888606) | ❌ | |
-| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
-| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
-| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
-| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
-| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
-|🩹➕| MOD+ | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/849347241493921745/70430141B3D27063622DA74FAD564B0C9761F4AB/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Customizable Shuttlecraft** | ❌ | [✅](https://steamcommunity.com/workshop/filedetails/?id=1102394541) | ❌ | |
+|➕| Outpost Shuttlecraft | ❌ | ❌[✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1114277962) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1684891736258689270/6CBE81ABC1BDF17279472A273BE30C4DB19A79AB/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Starflower Crisis** | ❌ | ❌[✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2524412494) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/941714614644213847/47F1F1B383AC32C24A14C12512B3C1A23202852D/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Skittles Outfit Modpack** | ❌ | ❌[✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1146396826) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/449617965194715135/B99F26295F48845FB96E397BA5A2D090D4F29AD8/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | ** Explorerpod
+** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=738601381) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/788608432742138304/5F02E57513AFE30280794699E0297A05CAD4B126/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Core Tech** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1772732697) | ❌ | |
+
 
 # Construction
 
