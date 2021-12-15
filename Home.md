@@ -70,6 +70,17 @@ https://www.markdownguide.org/basic-syntax/
 
 # UI
 
+| | | <img src="https://github.githubassets.com/favicons/favicon.svg" width=30 height=30 /> | <img src="https://steamcommunity.com/favicon.ico" width=30 height=30 /> | <img src="https://chucklefish.org/wp-content/themes/chucklefish/img/logo-chucklefish-fish.png" width=30 height=30 /> | Comment |
+|---|---|:-:|:-:|:-:|---|
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1752436090257338352/115DD1AAC2108684D47C136248D5A068A5E91C13/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Futara's Dragon Pixel Full Bright Shader** | ❌ | ❌[✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2422986190) | ❌ | |
+|➕| Fullbright Monsters | ❌ | ❌[✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2628222548) | ❌ | FU overwrites changes |
+|➕| Fullbright Flora | ❌ | ❌[✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2628218117) | ❌ | |
+|➕| Fullbright Crops | ❌ | ❌[✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2628213443) | ❌ | |
+|➕| Armor Lights Full Bright | ❌ | ❌[✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2440256472) | ❌ | |
+|➕| Glitch Lights Full Bright | ❌ | ❌[✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2440033332) | ❌ | |
+|➕| Elithian Races - Trink Eyes Full Bright | ❌ | ❌[✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2449922337) | ❌ | |
+
+
 # Quality of Life
 
 # Farming
