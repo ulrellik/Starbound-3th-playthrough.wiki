@@ -41,7 +41,7 @@ https://www.markdownguide.org/basic-syntax/
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1848161050698698846/B1D3A4CDAEA4CD57424112B72E1F441C99534F66/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Starforge** | [✅](https://github.com/Frykas/TheStarForge) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2431875552) | ❌ | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1646587771520185046/33F7BE5919B5675DF2791F0F8A34305F68F414F7/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Betabound!** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2010607826) | [✅](https://community.playstarbound.com/resources/betabound.5946/) | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1634233991866050935/564E89391F3571CFD8A2DC41E62F9293EDA317EE/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Maple32** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2568667104) | [✅](https://community.playstarbound.com/resources/maple-32.6139/) | |
-
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1656726094525714885/F99B2E57517BC9060D72CF8920B265C265304A22/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Project Redemption** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1397217904) | [✅](https://community.playstarbound.com/resources/project-redemption.5377/) | |
 
 # Races
 
@@ -94,6 +94,7 @@ https://www.markdownguide.org/basic-syntax/
 
 | | | <img src="https://github.githubassets.com/favicons/favicon.svg" width=30 height=30 /> | <img src="https://steamcommunity.com/favicon.ico" width=30 height=30 /> | <img src="https://chucklefish.org/wp-content/themes/chucklefish/img/logo-chucklefish-fish.png" width=30 height=30 /> | Comment |
 |---|---|:-:|:-:|:-:|---|
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1792974823159337675/FBA2BCBA469E8F3BCB835D439907965FD3E3CDFD/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Stardust Core** | [✅](https://github.com/zetaPRIME/sb.StardustSuite) | [✅](https://steamcommunity.com/workshop/filedetails/?id=764887546) | ❌ | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1759188247844907066/5E39527D4F5A703B1C1A3D3C4F23912ACE01BA04/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Enhanced Storage** | [✅](https://github.com/NeoVanAlemania/EnhancedStorage) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=731220462) | [✅](https://community.playstarbound.com/resources/enhanced-storage.2450/) | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/877501800079814455/20BDD48072CB6CA222999411C73D7224092013A9/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **More Planet Info** | ❌ | [✅](https://steamcommunity.com/workshop/filedetails/?id=1117007107) | ❌ | |
 |🩹| Frackin Universe: More Planet Info Official Patch | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2141522956) | ❌ | |
@@ -168,6 +169,7 @@ https://www.markdownguide.org/basic-syntax/
 |➕| gensou's legacy lore - The Bookstore addon FULL | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1331485599) | ❌ | |
 |➕| Project Redemption-Bookstore Compat | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2151304194) | ❌ | |
 |➕| Novakid Codices | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1824175379) | ❌ | |
+|➕| Project Redemption-Novakid Codices Integration | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2531020113) | ❌ | |
 |➕| Cut Content - Hiraki Corale Codices | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1816413438) | ❌ | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/948454236040871080/C6CCC5F4BF69E5CD009F5DA9E54E08638B7FC1F1/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Extended Story** | [✅](https://github.com/LunarEyeGaming/ExtendedStory) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=899795176) | [✅](https://community.playstarbound.com/resources/extended-story.5146/) | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1007060286058541666/E80960D62FFD868FC560619074A5BD351D0950AC/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Return to Earth Overhauled** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1845945195) | [✅](https://community.playstarbound.com/resources/return-to-earth-overhauled.5846/) | |
@@ -177,6 +179,13 @@ https://www.markdownguide.org/basic-syntax/
 
 | | | <img src="https://github.githubassets.com/favicons/favicon.svg" width=30 height=30 /> | <img src="https://steamcommunity.com/favicon.ico" width=30 height=30 /> | <img src="https://chucklefish.org/wp-content/themes/chucklefish/img/logo-chucklefish-fish.png" width=30 height=30 /> | Comment |
 |---|---|:-:|:-:|:-:|---|
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1628572732574166918/5A2CB522E681F29A04AE6561D7AE2DC5284F8EE9/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **The Black Armory** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1661195686) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1769331907133339598/288BED3277BAFC13205BE96813A19EBCD183AB00/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Project Knightfall** | ❌[✅](https://github.com/Nitrosteel/Project-Knightfall) | ❌[✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2010883172) | ❌[✅](https://community.playstarbound.com/resources/project-knightfall.5969/) | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1792974823160700787/D7EAFB46731880CCFE7969BD9F33961F71CEE83E/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **StarTech - Stardust Technologies** | [✅](https://github.com/zetaPRIME/sb.StardustSuite) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=764888606) | ❌ | |
+| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
+| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
+| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
+| <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
 | <img src="" width=30 height=30 /> | **MOD** | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
 |🩹➕| MOD+ | ❌[✅]() | ❌[✅]() | ❌[✅]() | |
 
