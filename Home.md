@@ -113,6 +113,9 @@ https://www.markdownguide.org/basic-syntax/
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1749054854241028190/7BB55F4EA8A24006E31F6504178ABA17817258E8/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Rare Monster Loot: Fixes and Improvements** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2382540826) | ❌ | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1629730806261122747/8AA7400A1FD0C07B1C0643013698ACD13BE7AD86/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Planet Navigation Tools** | [✅](https://github.com/DreadLord369/PlanetNavigationTools) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2613620322) | ❌ | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/829073734724384625/906FEAE55F3FB2F9A2C6826748D97C2AC2E6715C/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Extra Zoom Levels** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=729791646) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1693903621968580744/DB00A0D71A1D96D8FEED1C7F93A2CBC7DB886CE1/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Armok's Assorted Mod Fixes** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2579660173) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1698404257516192207/4C5A3C134718A92A002E0266C4D662C29A4CEFC4/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Detailed Ship Encounters** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2548423095) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/957471226144839646/E05E9FDCEA1602948273BD7C4481E74DD2065CA4/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Starbound Patch Project** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1543219534) | ❌ | |
 
 
 # Farming/Cooking
@@ -211,8 +214,4 @@ https://www.markdownguide.org/basic-syntax/
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1725423461659579755/E2ADC028AB15854C355DD3BF7AF71E76CBAA0DC9/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Janothia's Avali Door Pack** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1411633978) | ❌ | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/951842358507098906/88B733DC4296E5113441B2D5D7A51121F913FFA1/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Erchius Crystal Module** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1546909574) | ❌ | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/189542958398884792/7CDFC3B459D517B010B58C49AD97207D7AE33613/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Nostalgic Greenery** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=792823395) | ❌ | |
-
-# Tweaks
-https://steamcommunity.com/sharedfiles/filedetails/?id=2579660173
-https://steamcommunity.com/sharedfiles/filedetails/?id=1543219534
 
