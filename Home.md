@@ -49,9 +49,6 @@ https://www.markdownguide.org/basic-syntax/
 | | | <img src="https://github.githubassets.com/favicons/favicon.svg" width=30 height=30 /> | <img src="https://steamcommunity.com/favicon.ico" width=30 height=30 /> | <img src="https://chucklefish.org/wp-content/themes/chucklefish/img/logo-chucklefish-fish.png" width=30 height=30 /> | Comment |
 |---|---|:-:|:-:|:-:|---|
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/260470690639835806/4B15ACDF9FBC94261FE0B3CB04591E3940D4F243/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Avali Triage** | [✅](https://github.com/Avali-Triage-Team/Avali) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=729558042&searchtext=avali+triage) | [✅](https://community.playstarbound.com/resources/avali-triage.2852/) | |
-|➕| Extra Avali Objects | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1949190820) | ❌ | |
-|➕| Extra Avali Mannequins | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1938476850) | ❌ | |
-|➕| Extra Avali Doors | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1941344105) | ❌ | |
 |➕| Avali Additions | ❌ | [✅](https://steamcommunity.com/workshop/filedetails/?id=751976722) | ❌ | |
 |➕| Avali Plated Energy Rail Hatch | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=946935581) | ❌ | |
 |➕| Avali Plus | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1636662922) | ❌ | INCOMP FU |
