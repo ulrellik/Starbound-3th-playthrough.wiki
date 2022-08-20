@@ -175,6 +175,7 @@ https://www.markdownguide.org/basic-syntax/
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1007060286058541666/E80960D62FFD868FC560619074A5BD351D0950AC/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Return to Earth Overhauled** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=1845945195) | [✅](https://community.playstarbound.com/resources/return-to-earth-overhauled.5846/) | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/1859420404145817649/F60F407C1492B30D8693DA6E1B860F2625AE58E0/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Novakid Artifact Quest Mod** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2661670128) | ❌ | |
 | <img src="https://steamuserimages-a.akamaihd.net/ugc/447365001610868938/D2105623927C64C08BDA65DE729CEA868F2F9B60/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Mecharachnid** | ❌ | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=734103731) | ❌ | |
+| <img src="https://steamuserimages-a.akamaihd.net/ugc/1875200864893726144/0A4D45A68287D08C34E75BEEE536E5AEB85361BC/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" width=30 height=30 /> | **Voided** | [✅](https://github.com/LunarEyeGaming/voided) | [✅](https://steamcommunity.com/sharedfiles/filedetails/?id=2822921122) | [✅](https://community.playstarbound.com/resources/voided-expansion-mod-wip.6197/) | WIP |
 
 
 # Equipment
